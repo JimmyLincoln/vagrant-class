@@ -15,5 +15,18 @@ Comparison points: Scripting, package management, container runtime overhead.
 
 Caveat: Choose Windows when an app strictly requires .NET Framework, MSSQL, or Windows-specific services.
 
+## Task 2: Configuring the OS with Bash Scripts
+Create a Bash script to:
+
+Update OS packages
+Install essential tools (if necessary)
+Enable firewall
+![Enable-Firewall](./images/enable-firewall.png)
+
+
 ## Task 3 Monitoring Logs
+# Install htop
+![Htop-Install](./images/htop-install.png)
+
+## View the Logs
 ![Logs](./images/logs.png)
